@@ -1,0 +1,298 @@
+[
+    {
+        "nome": "Iron Man",
+        "nomeptbr": "Homem de Ferro",
+        "ano": 2008,
+        "link": "https://www.marvel.com/movies/iron-man",
+        "imagem": "./assets/img/ironman.jpg",
+        "descricao": "Tony Stark, um industrial bilionário e inventor genial, é sequestrado e forçado a construir uma arma devastadora. Em vez disso, usando sua inteligência e engenhosidade, Tony constrói uma armadura de alta tecnologia e escapa do cativeiro."
+    },
+    {
+        "nome": "The Incredible Hulk",
+        "nomeptbr": "O Incrível Hulk",
+        "ano": 2008,
+        "link": "https://www.marvel.com/movies/the-incredible-hulk",
+        "imagem": "./assets/img/theincrediblehulk.jpg",
+        "descricao": "O cientista Bruce Banner busca desesperadamente uma cura para a radiação gama que envenenou suas células e o transforma no Hulk. Vivendo nas sombras, ele precisa lutar contra o General Ross e sua máquina militar, que buscam explorá-lo."
+    },
+    {
+        "nome": "Iron Man 2",
+        "nomeptbr": "Homem de Ferro 2",
+        "ano": 2010,
+        "link": "https://www.marvel.com/movies/iron-man-2",
+        "imagem": "./assets/img/ironman2.jpg",
+        "descricao": "Com o mundo agora ciente de sua identidade como Homem de Ferro, Tony Stark enfrenta pressão do governo, da imprensa e do público para compartilhar sua tecnologia com os militares."
+    },
+    {
+        "nome": "Thor",
+        "nomeptbr": "Thor",
+        "ano": 2011,
+        "link": "https://www.marvel.com/movies/thor",
+        "imagem": "./assets/img/thor.jpg",
+        "descricao": "O arrogante guerreiro Thor é banido de Asgard para a Terra, onde ele deve viver entre os humanos. Quando o vilão mais perigoso de seu mundo envia as forças mais sombrias de Asgard, Thor aprende o que é preciso para ser um verdadeiro herói."
+    },
+    {
+        "nome": "Captain America: The First Avenger",
+        "nomeptbr": "Capitão América: O Primeiro Vingador",
+        "ano": 2011,
+        "link": "https://www.marvel.com/movies/captain-america-the-first-avenger",
+        "imagem": "./assets/img/captainamericathefirstavenger.jpg",
+        "descricao": "Steve Rogers, um jovem franzino, se torna o supersoldado Capitão América para ajudar na guerra. Ele une forças com Bucky Barnes e Peggy Carter para lutar contra a organização maligna HYDRA, liderada pelo Caveira Vermelha."
+    },
+    {
+        "nome": "The Avengers",
+        "nomeptbr": "Os Vingadores",
+        "ano": 2012,
+        "link": "https://www.marvel.com/movies/the-avengers",
+        "imagem": "./assets/img/theavengers.jpg",
+        "descricao": "Quando um inimigo inesperado ameaça a segurança global, Nick Fury, diretor da S.H.I.E.L.D., recruta uma equipe para salvar o mundo de um desastre: Homem de Ferro, Hulk, Thor e Capitão América."
+    },
+    {
+        "nome": "Iron Man 3",
+        "nomeptbr": "Homem de Ferro 3",
+        "ano": 2013,
+        "link": "https://www.marvel.com/movies/iron-man-3",
+        "imagem": "./assets/img/ironman3.jpg",
+        "descricao": "O brilhante industrial Tony Stark enfrenta um inimigo cujo alcance não tem limites. Quando seu mundo pessoal é destruído, Stark embarca em uma jornada angustiante para encontrar os responsáveis."
+    },
+    {
+        "nome": "Thor: The Dark World",
+        "nomeptbr": "Thor: O Mundo Sombrio",
+        "ano": 2013,
+        "link": "https://www.marvel.com/movies/thor-the-dark-world",
+        "imagem": "./assets/img/thorthedarkworld.jpg",
+        "descricao": "Thor luta para restaurar a ordem no cosmo, mas uma raça antiga liderada pelo vingativo Malekith retorna para mergulhar o universo de volta nas trevas."
+    },
+    {
+        "nome": "Captain America: The Winter Soldier",
+        "nomeptbr": "Capitão América: O Soldado Invernal",
+        "ano": 2014,
+        "link": "https://www.marvel.com/movies/captain-america-the-winter-soldier",
+        "imagem": "./assets/img/captainamericathewintersoldier.jpg",
+        "descricao": "Steve Rogers se une a Natasha Romanoff, a Viúva Negra, para lutar contra um inimigo poderoso e sombrio na atual Washington, D.C."
+    },
+    {
+        "nome": "Guardians of the Galaxy",
+        "nomeptbr": "Guardiões da Galáxia",
+        "ano": 2014,
+        "link": "https://www.marvel.com/movies/guardians-of-the-galaxy",
+        "imagem": "./assets/img/guardiansofthegalaxy.jpg",
+        "descricao": "O aventureiro Peter Quill se torna alvo de uma caçada de recompensas depois de roubar uma esfera cobiçada por Ronan. Para escapar, ele se une a um grupo de desajustados: Rocket, Groot, Gamora e Drax, o Destruidor."
+    },
+    {
+        "nome": "Avengers: Age of Ultron",
+        "nomeptbr": "Vingadores: Era de Ultron",
+        "ano": 2015,
+        "link": "https://www.marvel.com/movies/avengers-age-of-ultron",
+        "imagem": "./assets/img/avengersageofultron.jpg",
+        "descricao": "Quando Tony Stark tenta reiniciar um programa de manutenção da paz, as coisas dão errado e os Vingadores precisam enfrentar o vilão Ultron, que ameaça a existência humana."
+    },
+    {
+        "nome": "Ant-Man",
+        "nomeptbr": "Homem-Formiga",
+        "ano": 2015,
+        "link": "https://www.marvel.com/movies/ant-man",
+        "imagem": "./assets/img/ant-man.jpg",
+        "descricao": "Armado com a incrível habilidade de encolher em escala, mas aumentar em força, o ladrão Scott Lang deve abraçar seu herói interior e ajudar seu mentor, Dr. Hank Pym, a proteger o segredo por trás de seu espetacular traje de Homem-Formiga."
+    },
+    {
+        "nome": "Captain America: Civil War",
+        "nomeptbr": "Capitão América: Guerra Civil",
+        "ano": 2016,
+        "link": "https://www.marvel.com/movies/captain-america-civil-war",
+        "imagem": "./assets/img/captainamericacivilwar.jpg",
+        "descricao": "Após um incidente com os Vingadores causar danos colaterais, a pressão política instala um sistema de responsabilidade. O novo status quo fratura os Vingadores, resultando em duas facções: uma liderada por Steve Rogers e outra por Tony Stark."
+    },
+    {
+        "nome": "Doctor Strange",
+        "nomeptbr": "Doutor Estranho",
+        "ano": 2016,
+        "link": "https://www.marvel.com/movies/doctor-strange",
+        "imagem": "./assets/img/doctorstrange.jpg",
+        "descricao": "Um neurocirurgião de fama mundial tem sua vida transformada após um acidente de carro que debilita suas mãos. Em busca de cura, ele descobre a magia em um lugar misterioso chamado Kamar-Taj e se torna a linha de frente contra forças místicas."
+    },
+    {
+        "nome": "Guardians of the Galaxy Vol. 2",
+        "nomeptbr": "Guardiões da Galáxia Vol. 2",
+        "ano": 2017,
+        "link": "https://www.marvel.com/movies/guardians-of-the-galaxy-vol-2",
+        "imagem": "./assets/img/guardiansofthegalaxyvol.2.jpg",
+        "descricao": "Os Guardiões devem lutar para manter sua recém-descoberta família unida enquanto desvendam o mistério da verdadeira ascendência de Peter Quill."
+    },
+    {
+        "nome": "Spider-Man: Homecoming",
+        "nomeptbr": "Homem-Aranha: De Volta ao Lar",
+        "ano": 2017,
+        "link": "https://www.marvel.com/movies/spider-man-homecoming",
+        "imagem": "./assets/img/spider-manhomecoming.jpg",
+        "descricao": "Após sua experiência com os Vingadores, Peter Parker volta para casa, onde vive com sua tia May, sob o olhar atento de seu novo mentor, Tony Stark. Peter tenta voltar à sua rotina normal, mas quando o vilão Abutre surge, tudo o que ele considera importante é ameaçado."
+    },
+    {
+        "nome": "Thor: Ragnarok",
+        "nomeptbr": "Thor: Ragnarok",
+        "ano": 2017,
+        "link": "https://www.marvel.com/movies/thor-ragnarok",
+        "imagem": "./assets/img/thorragnarok.jpg",
+        "descricao": "Preso do outro lado do universo, Thor precisa correr contra o tempo para voltar a Asgard e impedir o Ragnarok – a destruição de seu mundo – que está nas mãos da poderosa e implacável vilã Hela."
+    },
+    {
+        "nome": "Black Panther",
+        "nomeptbr": "Pantera Negra",
+        "ano": 2018,
+        "link": "https://www.marvel.com/movies/black-panther",
+        "imagem": "./assets/img/blackpanther.jpg",
+        "descricao": "Após a morte de seu pai, T'Challa retorna para a nação africana tecnologicamente avançada de Wakanda para assumir seu lugar como rei. No entanto, um antigo inimigo reaparece, e o poder de T'Challa como rei e Pantera Negra é testado."
+    },
+    {
+        "nome": "Avengers: Infinity War",
+        "nomeptbr": "Vingadores: Guerra Infinita",
+        "ano": 2018,
+        "link": "https://www.marvel.com/movies/avengers-infinity-war",
+        "imagem": "./assets/img/avengersinfinitywar.jpg",
+        "descricao": "Os Vingadores e seus aliados devem estar dispostos a sacrificar tudo em uma tentativa de derrotar o poderoso Thanos antes que sua onda de devastação e ruína coloque um fim ao universo."
+    },
+    {
+        "nome": "Ant-Man and The Wasp",
+        "nomeptbr": "Homem-Formiga e a Vespa",
+        "ano": 2018,
+        "link": "https://www.marvel.com/movies/ant-man-and-the-wasp",
+        "imagem": "./assets/img/antmanandthewaspquantumania.jpg",
+        "descricao": "Enquanto Scott Lang equilibra sua vida doméstica com suas responsabilidades como Homem-Formiga, ele é confrontado por Hope van Dyne e Dr. Hank Pym com uma nova missão urgente. Scott deve vestir o traje novamente e lutar ao lado da Vespa."
+    },
+    {
+        "nome": "Captain Marvel",
+        "nomeptbr": "Capitã Marvel",
+        "ano": 2019,
+        "link": "https://www.marvel.com/movies/captain-marvel",
+        "imagem": "./assets/img/captainmarvel.jpg",
+        "descricao": "Carol Danvers se torna uma das heroínas mais poderosas do universo quando a Terra é pega no meio de uma guerra galáctica entre duas raças alienígenas."
+    },
+    {
+        "nome": "Avengers: Endgame",
+        "nomeptbr": "Vingadores: Ultimato",
+        "ano": 2019,
+        "link": "https://www.marvel.com/movies/avengers-endgame",
+        "imagem": "./assets/img/avengersendgame.jpg",
+        "descricao": "Após os eventos devastadores de 'Guerra Infinita', o universo está em ruínas. Com a ajuda dos aliados restantes, os Vingadores se reúnem mais uma vez para reverter as ações de Thanos e restaurar a ordem do universo."
+    },
+    {
+        "nome": "Spider-Man: Far From Home",
+        "nomeptbr": "Homem-Aranha: Longe de Casa",
+        "ano": 2019,
+        "link": "https://www.marvel.com/movies/spider-man-far-from-home",
+        "imagem": "./assets/img/spider-manfarfromhome.jpg",
+        "descricao": "Peter Parker decide se juntar a seus melhores amigos em uma viagem de férias pela Europa. No entanto, seus planos de deixar os super-heróis para trás por algumas semanas são rapidamente comprometidos quando ele concorda em ajudar Nick Fury."
+    },
+    {
+        "nome": "Black Widow",
+        "nomeptbr": "Viúva Negra",
+        "ano": 2021,
+        "link": "https://www.marvel.com/movies/black-widow",
+        "imagem": "./assets/img/blackwidow.jpg",
+        "descricao": "Natasha Romanoff, também conhecida como Viúva Negra, confronta as partes mais sombrias de sua história quando uma perigosa conspiração ligada ao seu passado surge. Perseguida por uma força que não vai parar por nada para derrubá-la, Natasha deve lidar com sua história como espiã."
+    },
+    {
+        "nome": "Shang-Chi and the Legend of the Ten Rings",
+        "nomeptbr": "Shang-Chi e a Lenda dos Dez Anéis",
+        "ano": 2021,
+        "link": "https://www.marvel.com/movies/shang-chi-and-the-legend-of-the-ten-rings",
+        "imagem": "./assets/img/shangchi.jpg",
+        "descricao": "Shang-Chi deve confrontar o passado que ele pensava ter deixado para trás quando é atraído para a teia da misteriosa organização dos Dez Anéis."
+    },
+    {
+        "nome": "Eternals",
+        "nomeptbr": "Eternos",
+        "ano": 2021,
+        "link": "https://www.marvel.com/movies/eternals",
+        "imagem": "./assets/img/eternals.jpg",
+        "descricao": "A saga dos Eternos, uma raça de seres imortais que viveram na Terra e moldaram sua história e civilizações."
+    },
+    {
+        "nome": "Spider-Man: No Way Home",
+        "nomeptbr": "Homem-Aranha: Sem Volta Para Casa",
+        "ano": 2021,
+        "link": "https://www.marvel.com/movies/spider-man-no-way-home",
+        "imagem": "./assets/img/spider-mannowayhome.jpg",
+        "descricao": "Com a identidade do Homem-Aranha agora revelada, Peter pede ajuda ao Doutor Estranho. Quando um feitiço dá errado, inimigos perigosos de outros mundos começam a aparecer, forçando Peter a descobrir o que realmente significa ser o Homem-Aranha."
+    },
+    {
+        "nome": "Doctor Strange in the Multiverse of Madness",
+        "nomeptbr": "Doutor Estranho no Multiverso da Loucura",
+        "ano": 2022,
+        "link": "https://www.marvel.com/movies/doctor-strange-in-the-multiverse-of-madness",
+        "imagem": "./assets/img/doctorstrangeinthemultiverseofmadness.jpg",
+        "descricao": "O Doutor Estranho, com a ajuda de aliados místicos, atravessa as realidades alternativas e perigosas do Multiverso para enfrentar um novo e misterioso adversário."
+    },
+    {
+        "nome": "Thor: Love and Thunder",
+        "nomeptbr": "Thor: Amor e Trovão",
+        "ano": 2022,
+        "link": "https://www.marvel.com/movies/thor-love-and-thunder",
+        "imagem": "./assets/img/thorloveandthunder.jpg",
+        "descricao": "Thor embarca em uma jornada diferente de tudo que já enfrentou: uma busca pela paz interior. Mas sua aposentadoria é interrompida por um assassino galáctico conhecido como Gorr, o Carniceiro dos Deuses, que busca a extinção dos deuses."
+    },
+    {
+        "nome": "Black Panther: Wakanda Forever",
+        "nomeptbr": "Pantera Negra: Wakanda Para Sempre",
+        "ano": 2022,
+        "link": "https://www.marvel.com/movies/black-panther-wakanda-forever",
+        "imagem": "./assets/img/blackpantherwakandaforever.jpg",
+        "descricao": "A Rainha Ramonda, Shuri, M'Baku, Okoye e as Dora Milaje lutam para proteger sua nação das potências mundiais intervenientes após a morte do Rei T'Challa."
+    },
+    {
+        "nome": "Ant-Man and The Wasp: Quantumania",
+        "nomeptbr": "Homem-Formiga e a Vespa: Quantumania",
+        "ano": 2023,
+        "link": "https://www.marvel.com/movies/ant-man-and-the-wasp-quantumania",
+        "imagem": "./assets/img/antmanandthewaspquantumania.jpg",
+        "descricao": "Os parceiros super-heróis Scott Lang e Hope van Dyne, junto com os pais de Hope e a filha de Scott, exploram o Reino Quântico, interagindo com novas criaturas estranhas e embarcando em uma aventura que os levará além dos limites do que pensavam ser possível."
+    },
+    {
+        "nome": "Guardians of the Galaxy Vol. 3",
+        "nomeptbr": "Guardiões da Galáxia Vol. 3",
+        "ano": 2023,
+        "link": "https://www.marvel.com/movies/guardians-of-the-galaxy-vol-3",
+        "imagem": "./assets/img/guardiansofthegalaxyvolume3.jpg",
+        "descricao": "Ainda se recuperando da perda de Gamora, Peter Quill deve reunir sua equipe em uma missão perigosa para salvar a vida de Rocket - uma missão que, se não for concluída com sucesso, pode muito bem levar ao fim dos Guardiões como os conhecemos."
+    },
+    {
+        "nome": "The Marvels",
+        "nomeptbr": "As Marvels",
+        "ano": 2023,
+        "link": "https://www.marvel.com/movies/the-marvels",
+        "imagem": "./assets/img/themarvels.jpg",
+        "descricao": "Carol Danvers, a Capitã Marvel, teve sua identidade recuperada dos Kree e se vingou da Inteligência Suprema. Mas consequências não intencionais fazem com que Carol carregue o fardo de um universo desestabilizado."
+    },
+    {
+        "nome": "Deadpool & Wolverine",
+        "nomeptbr": "Deadpool & Wolverine",
+        "ano": 2024,
+        "link": "https://www.marvel.com/movies/deadpool-and-wolverine",
+        "imagem": "./assets/img/deadpoolandwolverine.jpg",
+        "descricao": "Wolverine se junta ao 'mercenário tagarela' na terceira parte da franquia de filmes Deadpool."
+    },
+    {
+        "nome": "Captain America: Brave New World",
+        "nomeptbr": "Capitão América: Admirável Mundo Novo",
+        "ano": 2025,
+        "link": "https://www.marvel.com/movies/captain-america-brave-new-world",
+        "imagem": "./assets/img/captainamericabravenewworld.jpg",
+        "descricao": "Após a eleição de Thaddeus Ross como presidente dos Estados Unidos, Sam Wilson se encontra no meio de um incidente internacional e deve trabalhar para deter os verdadeiros cérebros por trás dele."
+    },
+    {
+        "nome": "Thunderbolts*",
+        "nomeptbr": "Thunderbolts*",
+        "ano": 2025,
+        "link": "https://www.marvel.com/movies/thunderbolts",
+        "imagem": "./assets/img/thenewavengers.jpg",
+        "descricao": "Um grupo de anti-heróis vai em missões para o governo."
+    },
+    {
+        "nome": "The Fantastic Four: First Steps",
+        "nomeptbr": "Quarteto Fantástico: Primeiros Passos",
+        "ano": 2025,
+        "link": "https://www.marvel.com/movies/the-fantastic-four-first-steps",
+        "imagem": "./assets/img/thefantasticfourfirststeps.jpg",
+        "descricao": "Reed Richards, Sue Storm, Johnny Storm e Ben Grimm enfrentam seu desafio mais assustador até agora. Forçados a equilibrar seus papéis como heróis com seus laços familiares, eles devem defender a Terra de Galactus."
+    }
+]

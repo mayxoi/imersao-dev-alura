@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./assets/styles/style.css">
+    <link rel="stylesheet" href="./assets/styles/timeline.css">
+    <title>Marvel Universe - Linha do Tempo</title>
+  </head>
+  <body>
+    <header>
+      <h1><a href="index.html" class="header-link">Marvel Universe</a></h1>
+      <div class="header-right">
+        <nav class="navigation">
+          <a href="index.html">Home</a>
+          <a href="timeline.html">Linha do Tempo</a>
+        </nav>
+        <div class="search-container">
+          <input type="text" placeholder="Procurar um filme..." id="search-input" class="search-input">
+          <button id="search-toggle" class="search-toggle" aria-label="Abrir pesquisa"><i class="fas fa-search search-icon"></i></button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <h2>A Ordem Cronológica do MCU</h2>
+            <p>Explore os filmes do Universo Cinematográfico Marvel na ordem em que os eventos aconteceram. Esta linha do tempo te guiará através das Sagas do Infinito e do Multiverso.</p>
+        </section>
+        <div class="timeline-container">
+            <!-- A linha do tempo será gerada aqui -->
+        </div>
+    </main>
+
+    <footer>
+      <a href="https://github.com/mayxoi">GitHub</a>
+      <a href="https://www.alura.com.br/">Alura</a>
+      <a href="https://www.linkedin.com/in/mayanna-leal/">LinkedIn</a>
+      <button id="back-to-top-btn" title="Voltar ao topo"><i class="fas fa-arrow-up"></i></button>
+    </footer>
+    <script src="./assets/scripts/timeline.js"></script>
+  </body>
+</html>
